@@ -2,7 +2,7 @@
 
 ## What it is
 
-The constraint checker is a Python tool that tests whether a self-consistency constraint written by a large language model (LLM) is correct. Our constraint generator asks Claude to derive the physical rules that a vesicle fit must obey. The checker is built into the same app. It takes the equations the generator wrote and tests each one against a model vesicle whose correct answers we already know. It reports which equations are right, which are close, which are wrong, which are true but useless, and which important ones are missing.
+The constraint checker is a Python tool that tests whether a self-consistency constraint written by a large language model (LLM) is correct. Our constraint generator asks Claude to derive the physical rules that a vesicle fit must obey. The checker is built into the same app. It takes the equations the generator wrote and tests each one against a model vesicle whose correct answers we already know (a synthetic vesicle has been built as we do not have actual data to work with yet). It reports which equations are right, which are close, which are wrong, which are true but useless, and which important ones are missing.
 
 The checker does not check whether a fit's numbers are correct. A SAXS fit can match the measured curve closely and still describe a structure that cannot physically exist, for example a shell with more volume than its lipids could fill. The checker's job is to catch that: it tests whether a self-consistency constraint written by a large language model (LLM) correctly rules out impossible structures.
 
